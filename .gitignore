@@ -1,0 +1,23 @@
+# YOLO datasets
+datasets/
+data/
+
+# Training outputs
+runs/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Environment files
+.env

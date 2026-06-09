@@ -1,0 +1,7 @@
+# custom_bytetrack.yaml
+tracker_type: bytetrack
+track_high_thresh: 0.3     # Lowered from 0.5 to catch smaller, compressed targets
+track_low_thresh: 0.1
+new_track_thresh: 0.4
+track_buffer: 90           # Increased from 30 to remember lost IDs longer
+match_thresh: 0.8

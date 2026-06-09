@@ -1,0 +1,1 @@
+model = YOLO('runs/detect/runs/train/yolov9t_jatayu_flagship/weights/best.pt')
