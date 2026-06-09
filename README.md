@@ -28,6 +28,15 @@
 - NumPy
 - Matplotlib
 
+## Results
+
+The models are evaluated using:
+
+- mAP@50
+- mAP@50-95
+- Precision
+- Recall
+- Inference Speed
 
 ## License
 
